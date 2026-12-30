@@ -43,9 +43,9 @@
       "data_license": "LicenseRef-Proprietary-Enamine",
       "data_license_source": "https://enamine.net/compound-libraries/fragment-libraries",
       "data_license_basis": "database-terms",
-      "evidence": "model/framework/code/main.py (BLOCKS_LIST, read_blocks, scaffold_based_sampling_unique); the file was counted: 8,500 different molecules, all readable by RDKit (md5 a420d603).",
+      "evidence": "model/checkpoints/README.md (date and libraries); model/framework/code/main.py (BLOCKS_LIST, read_blocks, scaffold_based_sampling_unique); the file was counted: 8,500 different molecules, all readable by RDKit (md5 a420d603).",
       "confidence": "high",
-      "note": "Catalogue version and download date not recorded. It is not the list of eos633t, which has the same file name and 254,517 building blocks.",
+      "note": "Downloaded on 1 November 2023 from five Enamine fragment libraries (3D-shape diverse, essential, high fidelity, natural product-like, single pharmacophore) and merged into one list, so the library of each fragment is not recorded. It is not the list of eos633t, which has the same file name and 254,517 building blocks.",
       "training_subset": "none",
       "data_match": "none"
     }
